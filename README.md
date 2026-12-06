@@ -44,9 +44,7 @@ Octopus Desk is two products that work together.
 
 ## 🖥️ Octopus Desk Agent
 
-<p align="center">
-  <img src="resources/readme/agent-features.jpg" alt="Octopus Desk Agent features" width="100%" />
-</p>
+
 
 A light blue dashboard that gives you the full picture of one workstation.
 
